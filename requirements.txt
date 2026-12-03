@@ -1,0 +1,10 @@
+streamlit
+gensim
+matplotlib
+seaborn
+tensorflow
+ipykernel
+pandas
+numpy
+scikit-learn
+tensorboard
